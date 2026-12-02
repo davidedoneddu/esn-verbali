@@ -1,0 +1,39 @@
+# Configurazione della sezione. Ogni sezione modifica questo file prima di caricare la skill.
+
+sezione:
+  nome: "ESN Nome-Sezione"                       # usato nelle firme: "Segretario ESN Nome-Sezione"
+  nome_esteso: "Erasmus Student Network Nome-Sezione"   # usato in intestazione e formula di apertura
+
+# Percorso (relativo alla cartella della skill) di un .docx con la carta intestata
+# (intestazione e piè di pagina). Lascia vuoto per un documento senza carta intestata.
+carta_intestata: ""
+
+# Font del corpo del testo. Lascia vuoto per usare quello della carta intestata.
+font: ""
+
+cariche:
+  presidente: "Presidente"
+  segretario: "Segretario"
+
+# Etichette delle categorie di presenti, nell'ordine in cui compaiono nel verbale
+categorie_presenti:
+  consiglio_direttivo: "Risultano presenti i seguenti membri del consiglio direttivo:"
+  soci_attivi: "Risultano presenti i seguenti soci attivi:"
+  soci_aspiranti: "Risultano presenti i seguenti soci aspiranti:"
+
+# Sigle per il nome del file AA.MM.GG-Tn
+sigle_tipo:
+  ordinaria: "O"
+  straordinaria: "S"
+
+firme:
+  - ruolo: "Segretario"        # chi verbalizza: il nome viene dal campo "verbalizzante" del JSON
+    chi: verbalizzante
+  - ruolo: "Presidente"
+    chi: presidente
+
+dopo_la_seduta:
+  mailing_list: ""             # es. soci@nomesezione.it
+  giorni_per_correzioni: 10
+  cartella_drive_doc: ""       # id della cartella Google Drive per i verbali in doc (opzionale)
+  cartella_drive_pdf: ""       # id della cartella per i PDF definitivi (opzionale)

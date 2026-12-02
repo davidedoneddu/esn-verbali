@@ -1,0 +1,34 @@
+# Configurazione di ESN Milano-Bicocca. Copiala in config/sezione.yaml e metti la carta intestata
+# della sezione (esportata da Google Docs in .docx, non inclusa nel repository) in assets/.
+
+sezione:
+  nome: "ESN Milano-Bicocca"
+  nome_esteso: "Erasmus Student Network Milano-Bicocca"
+
+carta_intestata: "assets/carta_intestata.docx"
+font: ""
+
+cariche:
+  presidente: "Presidente"
+  segretario: "Segretario"
+
+categorie_presenti:
+  consiglio_direttivo: "Risultano presenti i seguenti membri del consiglio direttivo:"
+  soci_attivi: "Risultano presenti i seguenti soci attivi:"
+  soci_aspiranti: "Risultano presenti i seguenti soci aspiranti:"
+
+sigle_tipo:
+  ordinaria: "O"
+  straordinaria: "S"
+
+firme:
+  - ruolo: "Segretario"
+    chi: verbalizzante
+  - ruolo: "Presidente"
+    chi: presidente
+
+dopo_la_seduta:
+  mailing_list: ""             # indirizzo della mailing list dei soci (non pubblicato)
+  giorni_per_correzioni: 10
+  cartella_drive_doc: ""       # id della cartella Verbali Doc (non pubblicato)
+  cartella_drive_pdf: ""       # id della cartella Verbali PDF (non pubblicato)

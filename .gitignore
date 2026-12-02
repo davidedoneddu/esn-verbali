@@ -1,0 +1,25 @@
+# Mai nel repository: registrazioni, trascrizioni e verbali reali (dati personali dei soci)
+*.m4a
+*.mp3
+*.wav
+*.ogg
+*.webm
+*.mp4
+*.txt
+!requirements.txt
+output/
+verbali/
+[0-9][0-9].[0-9][0-9].[0-9][0-9]-*.docx
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Carta intestata: ogni sezione tiene la propria fuori dal repository
+**/carta_intestata*.docx

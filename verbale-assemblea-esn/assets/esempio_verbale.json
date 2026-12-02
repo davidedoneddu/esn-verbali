@@ -1,0 +1,64 @@
+{
+  "tipo": "ordinaria",
+  "numero": 4,
+  "data": "2026-11-26",
+  "luogo": "Sala riunioni della sede",
+  "prima_convocazione": {"data": "2026-11-25", "ora": "19:00"},
+  "seconda_convocazione": {"data": "2026-11-26", "ora": "19:00"},
+  "aperta_in": "seconda",
+  "ora_apertura": "19:16",
+  "ora_chiusura": "21:27",
+  "presidente": {"nome": "Anna Bianchi", "ruolo": "Segretario"},
+  "verbalizzante": {"nome": "Anna Bianchi", "ruolo": "Segretario"},
+  "presidente_associazione": {"nome": "Chiara Conti", "ruolo": "Presidente"},
+  "presenti": {
+    "consiglio_direttivo": [
+      {"nome": "Giulia Russo", "ruolo": "Vicepresidente", "entra": "19:20", "esce": "20:40"},
+      {"nome": "Mario Rossi", "ruolo": "Tesoriere", "delega_di": "Chiara Conti"},
+      {"nome": "Anna Bianchi", "ruolo": "Segretario", "delega_di": "Paolo Ferri"}
+    ],
+    "soci_attivi": [
+      {"nome": "Luca Verdi", "ruolo": "Partnership Manager"},
+      {"nome": "Sara Neri", "ruolo": "HR Manager", "esce": "21:10"},
+      {"nome": "Elena Marino", "ruolo": "Communication Manager", "note": "con delega di Giulia Russo dalle 20:40"}
+    ],
+    "soci_aspiranti": [
+      {"nome": "Paolo Gialli"},
+      {"nome": "Marta Greco"}
+    ]
+  },
+  "odg": ["Comunicazioni Board", "Bilancio consuntivo", "Votazione Attivazione Erasmus", "Varie ed eventuali"],
+  "apertura": [
+    "All'apertura dell'assemblea si rende necessaria, mancando il collegio dei garanti, l'elezione di due soci a Garanti dell'Assemblea, Luca Verdi e Sara Neri. Con 9 voti presenti e 9 voti favorevoli vengono approvati."
+  ],
+  "punti": [
+    {
+      "titolo": "Comunicazioni Board",
+      "blocchi": [
+        {"tipo": "paragrafo", "testo": "Il Segretario Anna Bianchi aggiorna i presenti sulle attività del Consiglio Direttivo. Viene comunicato che è stato pubblicato il calendario degli eventi del semestre."},
+        {"tipo": "paragrafo", "testo": "Elena Marino chiede se il calendario sarà condiviso anche con gli aspiranti. Viene chiarito che sarà inviato a tutti i soci [VERIFICARE: data indicata]."}
+      ]
+    },
+    {
+      "titolo": "Bilancio consuntivo",
+      "blocchi": [
+        {"tipo": "paragrafo", "testo": "Il Tesoriere Mario Rossi presenta il bilancio consuntivo. Evidenzia che l'esercizio si chiude in pareggio."},
+        {"tipo": "paragrafo", "testo": "Sara Neri conferma di aver revisionato il documento e di averne verificato la coerenza dei numeri."},
+        {"tipo": "votazione", "modalita": "palese", "voti_presenti": 9, "quesito": "Approvazione del bilancio consuntivo", "favorevoli": 9, "contrari": 0, "astenuti": 0, "esito": "l'Assemblea approva il bilancio consuntivo"}
+      ]
+    },
+    {
+      "titolo": "Votazione Attivazione Erasmus",
+      "blocchi": [
+        {"tipo": "paragrafo", "testo": "Viene proposta l'attivazione degli studenti Erasmus come soci."},
+        {"tipo": "votazione", "modalita": "segreta", "maggioranza": "semplice", "voti_presenti": 9, "quesito": "Attivazione degli studenti Erasmus come soci", "favorevoli": 7, "contrari": 1, "astenuti": 1, "esito": "l'Assemblea approva l'attivazione degli studenti Erasmus come soci"}
+      ]
+    },
+    {
+      "titolo": "Varie ed eventuali",
+      "blocchi": [
+        {"tipo": "paragrafo", "testo": "Non emergono ulteriori questioni da discutere."}
+      ]
+    }
+  ]
+}
